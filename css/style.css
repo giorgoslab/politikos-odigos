@@ -23,3 +23,22 @@ th {
 tr:nth-child(even) {
     background-color: #f9f9f9;
 }
+
+#mp-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#mp-table th,
+#mp-table td {
+  border: 1px solid #000000;
+  text-align: left;
+  padding: .5rem;
+}
+
+#mp-table .filters th { font-weight: normal; }
+#mp-table .filters input { width: 100%; box-sizing: border-box; padding: .3rem; }
+
+.mp-pager { display: flex; gap: 1rem; align-items: center; justify-content: flex-end; margin-top: 1rem; }
+.mp-pager button { padding: .3rem .8rem; cursor: pointer; }
+.mp-pager button:disabled { opacity: .4; cursor: default; }
